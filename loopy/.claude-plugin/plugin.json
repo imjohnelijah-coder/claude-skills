@@ -1,0 +1,15 @@
+{
+  "name": "loopy",
+  "description": "Craft, run, debrief and save bounded AI-agent loops: discover repeated work, find or audit a published loop, interview to design a new one, run it with an evidence receipt, and keep project loops in LOOPS.md. Vendored verbatim from Forward Future's Loopy (MIT); supersedes loop-library.",
+  "version": "2.14.20",
+  "author": {
+    "name": "Alireza Rezvani",
+    "url": "https://alirezarezvani.com"
+  },
+  "homepage": "https://github.com/alirezarezvani/claude-skills/tree/main/loopy",
+  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "skills": [
+    "./"
+  ]
+}

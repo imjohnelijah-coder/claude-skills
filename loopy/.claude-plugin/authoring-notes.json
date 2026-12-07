@@ -1,0 +1,11 @@
+{
+  "attribution": {
+    "upstream": "https://github.com/Forward-Future/loopy",
+    "path": "skills/loopy/",
+    "commit": "75966cbd572a4185064971c9fe5e9c52e8f8456d",
+    "via_fork": "https://github.com/imjohnelijah-coder/loopy",
+    "license": "MIT",
+    "copyright": "Forward Future",
+    "derivation_note": "SKILL.md, agents/openai.yaml and references/*.md are byte-for-byte copies of upstream skills/loopy/. No deviations."
+  }
+}
