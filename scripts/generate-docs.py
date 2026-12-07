@@ -34,6 +34,7 @@ DOMAINS = {
     "c-level-agents": ("C-Level Agents", 19, ":material-account-group-outline:", "c-level-agents"),
     "loop-library": ("Loop Library", 20, ":material-repeat:", "loop-library"),
     "video": ("Video", 21, ":material-movie-open-outline:", "video-studio"),
+    "eiwa": ("Eiwa Governance", 22, ":material-compass-outline:", "eiwa"),
 }
 
 # Skills to skip (nested assets, samples, etc.)

@@ -1,0 +1,26 @@
+{
+  "owner": "Your Name",
+  "standing_rules": [
+    {"id": "R1", "level": "CONFIRM", "pattern": "\\b(change|update|edit)\\b.*\\b(app|platform|portal)\\b",
+     "rule": "Review the current flowchart before changing the platform, and update it with the change."},
+    {"id": "R2", "level": "SIGN-OFF", "pattern": "\\b(publish|deploy)\\b",
+     "rule": "Show the whole draft, with earlier versions kept together, before anything is published."}
+  ],
+  "projects": [
+    {
+      "id": "studio-app",
+      "name": "Studio client app",
+      "status": "active",
+      "summary": "Client portal for a training studio: bookings, packages, check-ins.",
+      "keywords": ["booking", "onboarding", "client portal", "wellness"],
+      "core_skills": ["ui-design-system", "database-schema-designer", "gdpr-audit-prep", "design-qa"],
+      "rules": ["Update the flowchart, change log and design notes with every change."],
+      "gates": [{"id": "P1", "level": "SIGN-OFF", "pattern": "\\b(client|health) data\\b.*\\b(move|export|migrate)\\b",
+                 "rule": "Moving client health data needs sign-off and a privacy check."}]
+    }
+  ],
+  "installed": [
+    {"name": "privacy-legal:pia-generation", "plugin": "privacy-legal", "house": "comply",
+     "description": "Generate a privacy impact assessment."}
+  ]
+}
