@@ -3,7 +3,7 @@ name: eiwa
 description: "Use at the start of any multi-step request, before publishing, sending, spending, signing or deleting anything, when choosing which skill should handle a task, when the owner corrects you, or when asked what has been decided or learned. Routes requests with eiwa_route.py, gates actions with eiwa_gate.py and keeps the decision log and lesson ladder with eiwa_ledger.py."
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   author: John Elijah Africa
   category: governance
   updated: 2026-12-07
@@ -54,6 +54,12 @@ Skip the loop for small talk and one-line answers. Never skip step 2 for an outb
 | learn | memory, retros, evaluation | self-eval, skill-retro, skillopt-sleep, agent-memory |
 
 `govern` is Eiwa itself. Run `eiwa_registry.py --stats` for live counts and `--output` to save the index.
+
+## Inventory and backlog
+
+When the owner asks what they have, or says to keep something "for later" or "as non-priority", add it
+to the overlay's `backlog` (priority `non-priority`, status `parked`) and show the result with
+`python3 ${CLAUDE_PLUGIN_ROOT}/skills/eiwa/scripts/eiwa_inventory.py` (`--markdown` for a document).
 
 ## Private overlay (sovereign data stays private)
 

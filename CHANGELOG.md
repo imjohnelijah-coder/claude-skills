@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **eiwa 1.1.0:** `eiwa_inventory.py` prints one view of what the owner has: projects by status (now including `parked` and `done`), a `backlog` of tools, kits, repos and ideas filed for later by priority (`now`, `next`, `non-priority`), installed tools by House and the library's counts; `--markdown` for a document, `--strict` exits 3 on an unknown status or priority. New `/cs-eiwa-inventory` command; the overlay schema and example gain the `backlog` list.
+
 ## [2.14.20] - 2026-12-03 — figure-view, agent-harness bundles and Prisma 7 fixes
 
 ### Added
