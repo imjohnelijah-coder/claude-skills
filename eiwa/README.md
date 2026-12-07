@@ -10,9 +10,10 @@ remembered afterwards.
 | Gates | `skills/eiwa/scripts/eiwa_gate.py` | AUTO / CONFIRM / SIGN-OFF / REFUSE for any proposed action |
 | Registry | `skills/eiwa/scripts/eiwa_registry.py` | One index of all skills, agents and commands, de-duplicated, by House |
 | Ledger | `skills/eiwa/scripts/eiwa_ledger.py` | Decision log and the self-learning lesson ladder |
+| Inventory | `skills/eiwa/scripts/eiwa_inventory.py` | One view of projects by status, the backlog by priority, installed tools and the library |
 | Constitution | `skills/eiwa/references/constitution.md` | The ten articles Eiwa governs by |
 
-All four tools are stdlib-only Python, support `--help`, `--sample` and `--json`, and use typed exit codes.
+All five tools are stdlib-only Python, support `--help`, `--sample` and `--json`, and use typed exit codes.
 
 ## Private by design
 
@@ -22,7 +23,7 @@ and decisions and lessons in `~/.config/eiwa/ledger.jsonl`. Neither is in this r
 
 ## Commands
 
-`/cs-eiwa <request>` · `/cs-eiwa-learn` · `/cs-eiwa-decide` · `/cs-eiwa-registry`, plus the
+`/cs-eiwa <request>` · `/cs-eiwa-learn` · `/cs-eiwa-decide` · `/cs-eiwa-registry` · `/cs-eiwa-inventory`, plus the
 `cs-eiwa-steward` agent.
 
 ## The self-learning loop
