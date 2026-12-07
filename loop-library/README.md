@@ -6,6 +6,10 @@ This folder is a **verbatim copy** of the `loop-library` skill from
 `references/discover.md`, and `references/audit.md` are unchanged from upstream
 (byte-for-byte). Licensed under the [MIT License](LICENSE) © Forward Future.
 
+> **Superseded:** upstream renamed this skill **Loopy** and keeps `loop-library`
+> only as a compatibility alias. For new installs use [`loopy/`](../loopy/),
+> which adds run, debrief, save (`LOOPS.md`) and publish workflows.
+
 ## What this skill is
 
 An installable guide that helps an AI agent **discover, find, audit, repair,

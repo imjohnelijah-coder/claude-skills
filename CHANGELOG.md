@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **loopy** (new top-level plugin): vendored verbatim from [Forward-Future/loopy](https://github.com/Forward-Future/loopy) at `75966cb` (MIT). Loopy is the current name of the already-vendored `loop-library` skill and adds run (evidence receipt), debrief, save/reuse (`LOOPS.md`) and publish workflows. `loop-library/` stays for existing installs and now points to `loopy/`.
+
 ## [2.14.20] - 2026-12-03 — figure-view, agent-harness bundles and Prisma 7 fixes
 
 ### Added
