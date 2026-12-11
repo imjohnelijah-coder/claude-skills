@@ -91,3 +91,7 @@ docs/commands/
 
 # trigger_gate.py local output
 gate-out/
+
+# graphify local build files
+graphify-out/cache/
+graphify-out/.graphify_root
