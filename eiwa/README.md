@@ -12,6 +12,7 @@ remembered afterwards.
 | Ledger | `skills/eiwa/scripts/eiwa_ledger.py` | Decision log and the self-learning lesson ladder |
 | Inventory | `skills/eiwa/scripts/eiwa_inventory.py` | One view of projects by status, the backlog by priority, installed tools and the library |
 | Constitution | `skills/eiwa/references/constitution.md` | The ten articles Eiwa governs by |
+| Code graphs | `skills/eiwa/references/code_graphs.md` | Graph-first rule: code questions go to each repo's graphify graph before raw files |
 
 All five tools are stdlib-only Python, support `--help`, `--sample` and `--json`, and use typed exit codes.
 

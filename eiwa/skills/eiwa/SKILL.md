@@ -3,10 +3,10 @@ name: eiwa
 description: "Use at the start of any multi-step request, before publishing, sending, spending, signing or deleting anything, when choosing which skill should handle a task, when the owner corrects you, or when asked what has been decided or learned. Routes requests with eiwa_route.py, gates actions with eiwa_gate.py and keeps the decision log and lesson ladder with eiwa_ledger.py."
 license: MIT
 metadata:
-  version: 1.1.0
+  version: 1.2.0
   author: John Elijah Africa
   category: governance
-  updated: 2026-12-07
+  updated: 2026-12-11
 ---
 
 # Eiwa — the sovereign governance brain
@@ -61,6 +61,15 @@ When the owner asks what they have, or says to keep something "for later" or "as
 to the overlay's `backlog` (priority `non-priority`, status `parked`) and show the result with
 `python3 ${CLAUDE_PLUGIN_ROOT}/skills/eiwa/scripts/eiwa_inventory.py` (`--markdown` for a document).
 
+## Code graphs (save tokens on code questions)
+
+Every repository carries a graphify graph in `graphify-out/`. For any question about code in one,
+query the graph first (`graphify def`, `callers`, `path`, `explain`, `query --budget 2000`) and open
+raw files only at the lines it points to; refresh with `graphify update .` after code changes. Local
+queries are AUTO; a semantic pass over docs or media calls a paid model, so it is CONFIRM and goes
+through the Claude API Cost & Token Control Playbook. Full rule, gates and where it works:
+`references/code_graphs.md`.
+
 ## Private overlay (sovereign data stays private)
 
 Projects, client names, partners, installed tool inventories and personal standing rules live in
@@ -83,3 +92,4 @@ The ledger lives beside it at `~/.config/eiwa/ledger.jsonl` (mode 600).
 - `references/self_learning_loop.md` — lesson ladder and the learn-House skills it drives
 - `references/houses_and_routing.md` — routing score, ambiguity rule, adding skills
 - `references/private_overlay.md` — overlay schema
+- `references/code_graphs.md` — graphify graph-first rule, gates, where it works

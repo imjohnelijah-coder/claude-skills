@@ -1,7 +1,7 @@
 {
   "name": "eiwa",
   "description": "Eiwa, a sovereign governance layer over a skills library: a deterministic router that sends each request to the right skill across ten Houses, approval gates (AUTO / CONFIRM / SIGN-OFF / REFUSE) checked before any publish, send, spend, sign or delete, a constitution, an append-only decision log, and a self-learning lesson ladder that promotes corrections to standing rules only on recurrence and the owner's adopt. Private projects and rules stay in a local overlay, never in the repo.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": {
     "name": "John Elijah Africa",
     "url": "https://github.com/imjohnelijah-coder"
