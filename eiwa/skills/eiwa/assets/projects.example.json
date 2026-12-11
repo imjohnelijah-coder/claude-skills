@@ -12,6 +12,12 @@
       "level": "SIGN-OFF",
       "pattern": "\\b(publish|deploy)\\b",
       "rule": "Show the whole draft, with earlier versions kept together, before anything is published."
+    },
+    {
+      "id": "R3",
+      "level": "CONFIRM",
+      "pattern": "\\b(semantic|llm|api key)\\b.*\\b(graph|graphify|extract)",
+      "rule": "A graphify semantic pass calls a paid model: show the file count and cost estimate first, per the token playbook."
     }
   ],
   "projects": [
@@ -51,6 +57,12 @@
       "plugin": "privacy-legal",
       "house": "comply",
       "description": "Generate a privacy impact assessment."
+    },
+    {
+      "name": "graphify",
+      "plugin": "graphifyy (CLI)",
+      "house": "build",
+      "description": "Code knowledge graph per repo; query it before reading files."
     }
   ],
   "backlog": [
