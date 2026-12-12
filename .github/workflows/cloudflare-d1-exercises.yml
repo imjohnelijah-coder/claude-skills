@@ -1,0 +1,50 @@
+# Loads imjohnelijah-coder/exercise-dataset (RepDB free tier, 708 exercises)
+# into the `lovelife-exercises` D1 database for LoveLIFE.
+# Run it by hand (Actions > Cloudflare D1 exercise import > Run workflow).
+# Needs repo secrets CLOUDFLARE_API_TOKEN (D1: Edit) and CLOUDFLARE_ACCOUNT_ID.
+# License: in-app use with attribution "Exercise data by RepDB (repdb.co)";
+# never expose the table as a public dataset or API.
+name: Cloudflare D1 exercise import
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  D1_NAME: lovelife-exercises
+  D1_ID: 215e66f1-48b4-48bc-9268-2ae0318eac6c
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/cloudflare
+
+      - name: Fetch dataset
+        run: git clone --depth 1 https://github.com/imjohnelijah-coder/exercise-dataset "$RUNNER_TEMP/dataset"
+
+      - name: Build SQL (not committed)
+        run: |
+          python3 .github/cloudflare/exercises_to_sql.py "$RUNNER_TEMP/dataset/exercises.json" > "$RUNNER_TEMP/exercises.sql"
+          cat > "$RUNNER_TEMP/wrangler.toml" <<EOF
+          name = "d1-import"
+          compatibility_date = "2025-06-15"
+          [[d1_databases]]
+          binding = "DB"
+          database_name = "$D1_NAME"
+          database_id = "$D1_ID"
+          EOF
+
+      - name: Import into D1
+        working-directory: ${{ runner.temp }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler@4 d1 execute "$D1_NAME" --remote --file=exercises.sql --yes
+          npx --yes wrangler@4 d1 execute "$D1_NAME" --remote --command="SELECT COUNT(*) AS exercises FROM exercises"
