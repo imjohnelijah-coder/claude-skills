@@ -41,3 +41,5 @@ strictest gate wins, an overlay can raise CONFIRM to SIGN-OFF but can never lowe
 Skills with their own gates keep them: `deal-desk` never auto-approves, `ship-gate` audits before
 production, `freeze` locks irreversible decisions for a cooldown. Eiwa's gate runs first; the
 skill's gate runs inside its own workflow. Both must pass.
+
+A public website, landing page or app also runs `website-legal-compliance` (see `references/legal_compliance_gate.md`) before `G1-PUBLISH` asks for the go word.

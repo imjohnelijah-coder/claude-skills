@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "name": "gemini-cli-skills",
-  "total_skills": 473,
+  "total_skills": 474,
   "skills": [
     {
       "name": "content-strategist",
@@ -827,6 +827,11 @@
       "name": "soc2-audit-prep",
       "category": "compliance-os",
       "description": "Use for /compliance-os:soc2-audit-prep, or before or during a SOC 2 Type II observation period."
+    },
+    {
+      "name": "website-legal-compliance",
+      "category": "compliance-os",
+      "description": "Use before launching, publishing or sharing a website or web app built with AI tools, or when asked whether a site could get the owner sued or breaks privacy, cookie, consent, accessibility or advertising rules. Runs a 20-point legal compliance review with site-type rules and paste-ready fixes."
     },
     {
       "name": "a11y-audit",
@@ -2403,7 +2408,7 @@
       "description": "Commercial resources"
     },
     "compliance-os": {
-      "count": 9,
+      "count": 10,
       "description": "Compliance-os resources"
     },
     "engineering": {

@@ -3,7 +3,7 @@ name: eiwa
 description: "Use at the start of any multi-step request, before publishing, sending, spending, signing or deleting anything, when choosing which skill should handle a task, when the owner corrects you, or when asked what has been decided or learned. Routes requests with eiwa_route.py, gates actions with eiwa_gate.py and keeps the decision log and lesson ladder with eiwa_ledger.py."
 license: MIT
 metadata:
-  version: 1.2.0
+  version: 1.3.0
   author: John Elijah Africa
   category: governance
   updated: 2026-12-11
@@ -93,3 +93,4 @@ The ledger lives beside it at `~/.config/eiwa/ledger.jsonl` (mode 600).
 - `references/houses_and_routing.md` — routing score, ambiguity rule, adding skills
 - `references/private_overlay.md` — overlay schema
 - `references/code_graphs.md` — graphify graph-first rule, gates, where it works
+- `references/legal_compliance_gate.md` — website legal compliance review before anything public ships
