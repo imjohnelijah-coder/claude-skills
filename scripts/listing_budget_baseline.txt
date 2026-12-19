@@ -37,7 +37,7 @@ coding-agent-rollout 248
 collab-proof 186
 commercial-skills 2129
 commit-craft 245
-compliance-os 1248
+compliance-os 1569
 compliance-team-eu-ai-act 325
 compliance-team-iso42001 259
 cra-readiness 505
@@ -50,6 +50,7 @@ design-qa 455
 docker-development 239
 dora-readiness 594
 dossier 266
+eiwa 376
 email-pair 478
 engineering-advanced-skills 12200
 engineering-skills 9841

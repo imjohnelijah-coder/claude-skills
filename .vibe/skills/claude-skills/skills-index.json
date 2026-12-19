@@ -1,7 +1,7 @@
 {
   "source": "claude-code-skills",
   "layout": "nested",
-  "total_skills": 406,
+  "total_skills": 407,
   "domains": {
     "engineering": [
       {
@@ -1873,6 +1873,11 @@
         "name": "soc2-audit-prep",
         "description": "Use for /compliance-os:soc2-audit-prep, or before or during a SOC 2 Type II observation period.",
         "path": "compliance-os/soc2-audit-prep"
+      },
+      {
+        "name": "website-legal-compliance",
+        "description": "Use before launching, publishing or sharing a website or web app built with AI tools, or when asked whether a site could get the owner sued or breaks privacy, cookie, consent, accessibility or advertising rules. Runs a 20-point legal compliance review with site-type rules and paste-ready fixes.",
+        "path": "compliance-os/website-legal-compliance"
       }
     ],
     "markdown-html": [
